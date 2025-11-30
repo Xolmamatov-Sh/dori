@@ -22,7 +22,7 @@ services:
     ports:
       - "8085:80"
     volumes:
-      - "/home/linux/Dorilar:/var/www/html"
+      - "D:/Dorilar:/var/www/html"
 
   phpmyadmin:
     image: phpmyadmin/phpmyadmin
